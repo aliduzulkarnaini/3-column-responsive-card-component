@@ -1,0 +1,210 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: #F2F2F2;
+    transition: background-color 250ms ease;
+}
+
+.container{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items:center;
+    overflow: hidden;
+    position: relative;
+    
+}
+
+.card-1{
+    background: #E28525;
+    min-height: 450px;
+    min-width: 300px;
+    margin-top: 80px;
+    border-radius: 10px 0 0 10px;
+    transform: translateY(24px);
+    animation: cardLoad 650ms ease forwards;
+    transition: transform 250ms ease, box-shadow 250ms ease, filter 250ms ease;
+}
+
+.card-2{
+    background: #016972;
+    min-height: 450px;
+    min-width: 300px;
+    margin-top: 80px;
+    transform: translateY(24px);
+    animation: cardLoad 650ms ease forwards;
+    transition: transform 250ms ease, box-shadow 250ms ease, filter 250ms ease;
+    animation-delay: 130ms;
+    box-shadow: 0 20px 40px rgba(0, 64, 63, 0.18);
+    
+}
+
+.card-3{
+    background: #00403F;
+    min-height: 450px;
+    min-width: 300px;
+    margin-top: 80px;
+    border-radius: 0 10px 10px 0;
+    transform: translateY(24px);
+    animation: cardLoad 650ms ease forwards;
+    transition: transform 250ms ease, box-shadow 250ms ease, filter 250ms ease;
+    animation-delay: 260ms;
+    
+}
+
+
+p {
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.75;
+    max-width: 210px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-family: sans-serif;
+}
+
+.logo {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 40px;
+}
+
+.logo > button {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 38px;
+    border: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo button img {
+    width: 50px;
+    height: 50px;
+}
+
+.card-1 .logo > button {
+    background: #B66B1F;
+    padding-left: 40px;
+}
+
+.card-2 .logo > button {
+    background: #005559;
+    padding-left: 40px;
+}
+
+.card-3 .logo > button {
+    background: #003332;
+    padding-left: 40px;
+}
+
+
+#btn-1 {
+    position: absolute;
+    bottom: 40px;
+    border: 2px;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 20px;
+    color: #E28525;
+    font-size: 15px;
+    
+}
+
+#btn-2 {
+    position: absolute;
+    bottom: 40px;
+    border: 2px;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 20px;
+    color: #016972;
+    font-size: 15px;
+    
+}
+
+#btn-3 {
+    position: absolute;
+    bottom: 40px;
+    border: 2px;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 20px;
+    color: #38514E;
+    font-size: 15px;
+    
+}
+
+h1{
+    color: white;
+    font-family: sans-serif;
+}
+
+.card-1:hover,
+.card-1:focus-within {
+    background:  #00590c;
+    transform: translate(-3px, -3px) scale(1.01);
+    box-shadow: 5px 5px 5px 5px #111111b0;
+   
+}
+
+.card-2:hover,
+.card-2:focus-within {
+    background: #00590c;
+    transform: translate(-3px, -3px) scale(1.01);
+    box-shadow: 5px 5px 5px 5px #111111b0;
+}
+
+.card-3:hover,
+.card-3:focus-within {
+    background: #00590c;
+    transform: translate(-3px, -3px) scale(1.01);
+    box-shadow: 5px 5px 5px 5px #111111b0;
+}
+
+h1::after {
+    content: "";
+    font-size: clamp(1.25rem, 5vw, 1.5rem);
+}
+
+h1:hover,
+h1:focus,
+h1:focus-within {
+    color: #e7bd28;
+    text-decoration-thickness: 2px;
+}
+
+#btn-1:hover,
+#btn-1:focus-visible,
+#btn-2:hover,
+#btn-2:focus-visible,
+#btn-3:hover,
+#btn-3:focus-visible {
+    background: transparent;
+    color: #ffffff;
+    outline: 2px solid #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px var(--shadow);
+}
+
+@keyframes cardLoad {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
